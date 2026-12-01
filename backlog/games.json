@@ -630,14 +630,19 @@
           "date": "2026-10-29",
           "note": "Added from Nintendo wishlist",
           "price": null
+        },
+        {
+          "date": "2026-12-01",
+          "price": 69.99,
+          "note": "Release date announced — Mar 4, 2027 · pre-order opened at $69.99"
         }
       ],
       "id": "kirby-and-the-world-beyond",
-      "lowestEver": null,
+      "lowestEver": 69.99,
       "platform": "Switch 2",
-      "price": null,
-      "regularPrice": null,
-      "releaseDate": "2027",
+      "price": 69.99,
+      "regularPrice": 69.99,
+      "releaseDate": "2027-03-04",
       "saleEnds": null,
       "screenshots": [
         "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000135065/2da8d23eca0294229f8cc50efce398891ff864ab05143fcd198b2185b70bc322",
@@ -651,10 +656,10 @@
         "extraLabel": "PUBLISHER",
         "genre": "Adventure",
         "players": "",
-        "size": "",
-        "sizeGB": null
+        "size": "9.7 GB",
+        "sizeGB": 9.7
       },
-      "statusNote": "Coming Spring 2027",
+      "statusNote": "Pre-order · releases Mar 4, 2027",
       "store": "Nintendo eShop",
       "storeUrl": "https://www.nintendo.com/us/store/products/kirby-and-the-world-beyond-switch-2/",
       "tags": [
@@ -678,6 +683,11 @@
           "date": "2026-11-28",
           "note": "Sale — end date not shown",
           "price": 59.49
+        },
+        {
+          "date": "2026-12-01",
+          "price": 69.99,
+          "note": "Correction — eShop price verified $69.99 full price on Nintendo's product page; the $59.49 figure was Best Buy/GameStop retailer pricing, not an eShop sale"
         }
       ],
       "hltb": {
@@ -687,9 +697,9 @@
         "url": null
       },
       "id": "call-of-duty-modern-warfare-4-standard-edition",
-      "lowestEver": 59.49,
+      "lowestEver": 69.99,
       "platform": "Switch 2",
-      "price": 59.49,
+      "price": 69.99,
       "regularPrice": 69.99,
       "releaseDate": "2026-10-23",
       "review": {
@@ -3733,14 +3743,19 @@
           "date": "2026-10-29",
           "note": "Added from App Store · expected Dec 4, 2026",
           "price": null
+        },
+        {
+          "date": "2026-12-01",
+          "price": 0,
+          "note": "Released — free-to-play (launched Nov 30, ahead of the expected Dec 4 date)"
         }
       ],
       "id": "petit-planet-ios",
-      "lowestEver": null,
+      "lowestEver": 0,
       "platform": "iPhone",
-      "price": null,
-      "regularPrice": null,
-      "releaseDate": "2026-12-04",
+      "price": 0,
+      "regularPrice": 0,
+      "releaseDate": "2026-11-30",
       "saleEnds": null,
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/4c/0e/6a4c0e72-bfd2-f587-bccd-dc846f6d6d31/EN-2208x1242-4.png/1242x699bb.jpg",
@@ -3757,7 +3772,7 @@
         "size": "4.0 GB",
         "sizeGB": 4
       },
-      "statusNote": "Coming soon · expected Dec 4, 2026 · Free download",
+      "statusNote": null,
       "store": "App Store",
       "storeUrl": "https://apps.apple.com/us/app/petit-planet/id6776621908",
       "tags": [
@@ -3817,5 +3832,5 @@
       "trailer": ""
     }
   ],
-  "updated": "2026-11-28"
+  "updated": "2026-12-01"
 }
