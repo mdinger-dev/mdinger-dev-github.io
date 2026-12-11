@@ -1143,16 +1143,27 @@
           "date": "2026-10-29",
           "note": "Added from Nintendo wishlist",
           "price": null
+        },
+        {
+          "date": "2026-12-11",
+          "note": "Pre-orders opened — releases Apr 2, 2027",
+          "price": 59.99
         }
       ],
       "id": "spyro-a-realm-beyond",
-      "lowestEver": null,
+      "lowestEver": 59.99,
       "platform": "Switch 2",
-      "price": null,
-      "regularPrice": null,
-      "releaseDate": "2027",
+      "price": 59.99,
+      "regularPrice": 59.99,
+      "releaseDate": "2027-04-02",
       "saleEnds": null,
-      "screenshots": [],
+      "screenshots": [
+        "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000128119/e34017137b4468fbc034147359966d429f3cb1491b15802a024ce0a1e07f494a",
+        "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000128119/516c67c73a3c0c8d5f1f1ced037694d08d5a7468cf70280b03226a53433141e4",
+        "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000128119/a3bd635a4c36fb4fefd98a2539f751f54fc75df1088c24bcfadf67b3b0ed74f1",
+        "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000128119/4a84645222854b6bc604db44044b3cd0b997cb56481e1297dca72dfe03f5a3ea",
+        "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000128119/5ac30b60df4cd2d726bc34ff941c9f0fddaceb40ee59c72d8379cdb2256eefc2"
+      ],
       "specs": {
         "extra": "Activision",
         "extraLabel": "PUBLISHER",
@@ -1161,7 +1172,7 @@
         "size": null,
         "sizeGB": null
       },
-      "statusNote": "Coming Spring 2027",
+      "statusNote": "Pre-order · releases Apr 2, 2027",
       "store": "Nintendo eShop",
       "storeUrl": "https://www.nintendo.com/us/store/products/spyro-a-realm-beyond-switch-2/",
       "tags": [
@@ -1872,14 +1883,19 @@
           "date": "2026-10-29",
           "note": "Added from Nintendo wishlist",
           "price": null
+        },
+        {
+          "date": "2026-12-11",
+          "note": "Pre-orders opened — releases Mar 18, 2027",
+          "price": 69.99
         }
       ],
       "id": "the-duskbloods",
-      "lowestEver": null,
+      "lowestEver": 69.99,
       "platform": "Switch 2",
-      "price": null,
-      "regularPrice": null,
-      "releaseDate": "2027",
+      "price": 69.99,
+      "regularPrice": 69.99,
+      "releaseDate": "2027-03-18",
       "saleEnds": null,
       "screenshots": [
         "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000098071/5ef2f8abbc8b02fd7c543ecee31999b238f0ce87d5e5ff15dceada0d8299b6a4",
@@ -1896,11 +1912,11 @@
         "size": "TBA",
         "sizeGB": null
       },
-      "statusNote": "Coming 2027",
+      "statusNote": "Pre-order · releases Mar 18, 2027",
       "store": "Nintendo eShop",
       "storeUrl": "https://www.nintendo.com/us/store/products/the-duskbloods-switch-2/",
       "tags": [
-        "Coming 2027",
+        "Pre-order",
         "FromSoftware",
         "Multiplayer"
       ],
@@ -3893,5 +3909,5 @@
       "trailer": ""
     }
   ],
-  "updated": "2026-12-10"
+  "updated": "2026-12-11"
 }
