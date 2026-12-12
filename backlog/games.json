@@ -1245,6 +1245,11 @@
           "date": "2026-10-29",
           "note": "Added from Nintendo wishlist",
           "price": 49.99
+        },
+        {
+          "date": "2026-12-12",
+          "note": "Sale — ends Jan 2",
+          "price": 39.99
         }
       ],
       "hltb": {
@@ -1254,9 +1259,9 @@
         "url": "https://howlongtobeat.com/game/109526"
       },
       "id": "dragons-dogma-2-dark-arisen",
-      "lowestEver": 49.99,
+      "lowestEver": 39.99,
       "platform": "Switch 2",
-      "price": 49.99,
+      "price": 39.99,
       "regularPrice": 49.99,
       "releaseDate": "2026-10-09",
       "review": {
@@ -1264,7 +1269,7 @@
         "source": "OpenCritic",
         "url": "https://opencritic.com/game/21470/dragons-dogma-2-dark-arisen"
       },
-      "saleEnds": null,
+      "saleEnds": "2027-01-02",
       "screenshots": [
         "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000118031/e755db74c780858a67bdf46aafbb53856d47b9ca867aa68f1360189f36f9fb6a",
         "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000118031/9bb2548fbcaf96bc136a7c4b1ec930e60dc0a397bdc94474faee8541fed73f46",
@@ -1575,6 +1580,11 @@
           "date": "2026-10-29",
           "note": "Added from Nintendo wishlist",
           "price": 39.99
+        },
+        {
+          "date": "2026-12-12",
+          "note": "Sale — ends Jan 2",
+          "price": 29.99
         }
       ],
       "hltb": {
@@ -1584,9 +1594,9 @@
         "url": "https://howlongtobeat.com/game/57514"
       },
       "id": "devil-may-cry-5-devil-hunter-edition",
-      "lowestEver": 39.99,
+      "lowestEver": 29.99,
       "platform": "Switch 2",
-      "price": 39.99,
+      "price": 29.99,
       "regularPrice": 39.99,
       "releaseDate": "2026-06-23",
       "review": {
@@ -1594,7 +1604,7 @@
         "source": "OpenCritic",
         "url": "https://opencritic.com/game/6629/devil-may-cry-5"
       },
-      "saleEnds": null,
+      "saleEnds": "2027-01-02",
       "screenshots": [
         "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000113876/d70add259c020967b903337ca58d4fe225498a7ae6e2c550bf8e5ac9f74a9402",
         "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000113876/6c7c0539a03776f1400cb2f7c4bc7376f277e0b3a25c48d03661d10d825bf881",
@@ -1682,6 +1692,12 @@
           "price": 39.99
         }
       ],
+      "hltb": {
+        "completionist": null,
+        "main": 159,
+        "mainExtra": null,
+        "url": "https://howlongtobeat.com/game/42802"
+      },
       "id": "kingdom-hearts-hd-1-5-plus-2-5-remix",
       "lowestEver": 39.99,
       "platform": "Switch 2",
@@ -1716,13 +1732,7 @@
         "6 games in one"
       ],
       "title": "KINGDOM HEARTS -HD 1.5+2.5 ReMIX-",
-      "trailer": "qiE8hv-drXs",
-      "hltb": {
-        "main": 159,
-        "mainExtra": null,
-        "completionist": null,
-        "url": "https://howlongtobeat.com/game/42802"
-      }
+      "trailer": "qiE8hv-drXs"
     },
     {
       "banner": "https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_1240/b_white/f_auto/q_auto/store/software/switch2/70010000130289/763ada1052f5bf7b46b69a190f0646bc60f00b61f6b3a106a3f3331273194cb3",
@@ -3483,6 +3493,11 @@
           "date": "2026-11-19",
           "note": "Sale ended — back to full price",
           "price": 29.99
+        },
+        {
+          "date": "2026-12-12",
+          "note": "Sale — ends Jan 1",
+          "price": 22.49
         }
       ],
       "hltb": {
@@ -3492,9 +3507,9 @@
         "url": null
       },
       "id": "dispatch-nintendo-switch-2-edition",
-      "lowestEver": 23.99,
+      "lowestEver": 22.49,
       "platform": "Switch 2",
-      "price": 29.99,
+      "price": 22.49,
       "regularPrice": 29.99,
       "releaseDate": "2026-01-28",
       "review": {
@@ -3502,7 +3517,7 @@
         "source": "OpenCritic",
         "url": "https://opencritic.com/game/19505/game/reviews?sort=newest"
       },
-      "saleEnds": null,
+      "saleEnds": "2027-01-01",
       "screenshots": [
         "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000110051/1b704f6b17d318c7d284859d08863ea0ea0816a22f38258a525bf4bc21fb73a0",
         "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000110051/b33dcad11f8c65aca40901f45bf6a4ac4e470ed441c2059e17de4cbb51a1384a",
@@ -3828,6 +3843,11 @@
       "price": 0,
       "regularPrice": 0,
       "releaseDate": "2026-11-30",
+      "review": {
+        "score": 81,
+        "source": "OpenCritic",
+        "url": "https://opencritic.com/game/21847/petit-planet"
+      },
       "saleEnds": null,
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/4c/0e/6a4c0e72-bfd2-f587-bccd-dc846f6d6d31/EN-2208x1242-4.png/1242x699bb.jpg",
@@ -3853,12 +3873,7 @@
         "9+"
       ],
       "title": "Petit Planet",
-      "trailer": "",
-      "review": {
-        "score": 81,
-        "source": "OpenCritic",
-        "url": "https://opencritic.com/game/21847/petit-planet"
-      }
+      "trailer": ""
     },
     {
       "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a2/45/a9/a245a996-ed95-7fbd-4748-18ecf1da4498/01_FTUE_iPhone_2868x1320_Englsih.png/1242x571bb.jpg",
@@ -3909,5 +3924,5 @@
       "trailer": ""
     }
   ],
-  "updated": "2026-12-11"
+  "updated": "2026-12-12"
 }
