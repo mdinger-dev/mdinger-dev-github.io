@@ -985,6 +985,11 @@
           "date": "2026-11-01",
           "note": "Sale ended — back to full price",
           "price": 49.99
+        },
+        {
+          "date": "2026-12-16",
+          "note": "Sale — ends Jan 5",
+          "price": 39.99
         }
       ],
       "hltb": {
@@ -996,7 +1001,7 @@
       "id": "everspace-2-galactic-edition",
       "lowestEver": 39.99,
       "platform": "Switch 2",
-      "price": 49.99,
+      "price": 39.99,
       "regularPrice": 49.99,
       "releaseDate": "2026-08-12",
       "review": {
@@ -1004,7 +1009,7 @@
         "source": "OpenCritic",
         "url": "https://opencritic.com/game/10830/everspace-2"
       },
-      "saleEnds": null,
+      "saleEnds": "2027-01-05",
       "screenshots": [
         "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000131856/516a70c30092c6d26b3418217b5aaaf7e545241a68419c1457f3a61558820a77",
         "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000131856/72770cc37de89ceed4f5369e87bbb572c012e3950324b01553c8a3a7f77e9412",
@@ -2199,6 +2204,11 @@
           "date": "2026-10-29",
           "note": "Added from Nintendo wishlist",
           "price": 39.99
+        },
+        {
+          "date": "2026-12-16",
+          "note": "Sale — ends Jan 5",
+          "price": 27.99
         }
       ],
       "hltb": {
@@ -2208,9 +2218,9 @@
         "url": "https://howlongtobeat.com/game/129947"
       },
       "id": "south-of-midnight-weavers-edition",
-      "lowestEver": 39.99,
+      "lowestEver": 27.99,
       "platform": "Switch 2",
-      "price": 39.99,
+      "price": 27.99,
       "regularPrice": 39.99,
       "releaseDate": "2026-03-31",
       "review": {
@@ -2218,7 +2228,7 @@
         "source": "OpenCritic",
         "url": "https://opencritic.com/game/18309/18309/reviews?sort=score-high&page=5"
       },
-      "saleEnds": null,
+      "saleEnds": "2027-01-05",
       "screenshots": [
         "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000112012/6275f0a2a5fa920e59b7aea7e10b3b4eaeae7c57de928f2818acfeb070133017",
         "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000112012/6980a72de386d676e836ed6773afd6bd256614d2a0be0d92f2ea25de78429040",
@@ -3924,5 +3934,5 @@
       "trailer": ""
     }
   ],
-  "updated": "2026-12-13"
+  "updated": "2026-12-16"
 }
