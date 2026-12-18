@@ -293,6 +293,11 @@
           "date": "2026-10-29",
           "note": "Added from Nintendo wishlist",
           "price": 19.99
+        },
+        {
+          "date": "2026-12-18",
+          "note": "Sale — ends Jan 7",
+          "price": 4.99
         }
       ],
       "hltb": {
@@ -302,9 +307,9 @@
         "url": "https://howlongtobeat.com/game/31384"
       },
       "id": "middle-earth-shadow-of-mordor-game-of-the-year-edition",
-      "lowestEver": 19.99,
+      "lowestEver": 4.99,
       "platform": "Switch 2",
-      "price": 19.99,
+      "price": 4.99,
       "regularPrice": 19.99,
       "releaseDate": "2026-09-30",
       "review": {
@@ -312,7 +317,7 @@
         "source": "OpenCritic",
         "url": "https://opencritic.com/game/201/middle-earth-shadow-of-mordor/charts"
       },
-      "saleEnds": null,
+      "saleEnds": "2027-01-07",
       "screenshots": [
         "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000131244/e1de3f8f2a90a349a521af24c0b0603ab3997bae532982c26f6491fc224a209c",
         "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000131244/b254729878d61c248d1061a44b12626d3602bae1f09353240b858a06a6d446c2",
@@ -3934,5 +3939,5 @@
       "trailer": ""
     }
   ],
-  "updated": "2026-12-16"
+  "updated": "2026-12-18"
 }
