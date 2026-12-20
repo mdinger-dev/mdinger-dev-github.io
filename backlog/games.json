@@ -2026,6 +2026,11 @@
           "date": "2026-11-19",
           "note": "Sale ended — back to full price",
           "price": 19.99
+        },
+        {
+          "date": "2026-12-20",
+          "note": "Sale — ends Jan 10",
+          "price": 12.99
         }
       ],
       "hltb": {
@@ -2035,9 +2040,9 @@
         "url": "https://howlongtobeat.com/game/152041"
       },
       "id": "mixtape",
-      "lowestEver": 14.99,
+      "lowestEver": 12.99,
       "platform": "Switch 2",
-      "price": 19.99,
+      "price": 12.99,
       "regularPrice": 19.99,
       "releaseDate": "2026-05-07",
       "review": {
@@ -2045,7 +2050,7 @@
         "source": "OpenCritic",
         "url": "https://opencritic.com/game/20188/mixtape"
       },
-      "saleEnds": null,
+      "saleEnds": "2027-01-10",
       "screenshots": [
         "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000113916/83ff273c2d375ea73073b00ad2be2bf9d8ebe3a907ab7ccf44e2513fc3c96fdd",
         "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000113916/3cd8f4188c609d5bc3a547f4b7980e26ef0ca2ce4d56faf33d3c75f0c5b1ad29",
@@ -3939,5 +3944,5 @@
       "trailer": ""
     }
   ],
-  "updated": "2026-12-18"
+  "updated": "2026-12-20"
 }
